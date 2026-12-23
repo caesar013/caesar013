@@ -26,7 +26,7 @@
 <h3 align="left">Languages and Tools:</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,docker,linux,git,postman,java,kotlin,rust,ts" />
+    <img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,docker,linux,git,postman,java,rust,ts" />
   </a>
 </p>
 
