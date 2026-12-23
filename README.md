@@ -1,15 +1,16 @@
 <!-- Typing SVG from beloved https://github.com/denvercoder1/readme-typing-svg -->
 
-<h1 align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=5BEEF7&center=true&vCenter=true&width=435&lines=Hi%2C%F0%9F%91%8B+I'm+Caesar" alt="Typing SVG" /></a></h1>
-<br>
+<h1 align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=5BEEF7&center=true&vCenter=true&width=500&lines=Hi%2C%F0%9F%91%8B+I'm+Caesar;Backend+Developer;Laravel+%C2%B7+MySQL+%C2%B7+Docker" alt="Typing SVG" /></a></h1>
 
-<h3 align="center">Informatics Engineering Student at State Polytechnic of Malang | Junior Web Developer | Laravel</h3>
+<h3 align="center">Backend Developer | Laravel | Leveling up to Senior Backend</h3>
 
 <p align="left"><img src="https://komarev.com/ghpvc/?username=caesar013&label=Profile%20views&color=0e75b6&style=flat" alt="caesar013" /></p>
 
-- 🔭 I’m currently working on myself.
+- 🔭 I build and run production backends: Laravel APIs, payments, queues, and MySQL.
 
-- 🌱 I’m currently learning **Java**
+- 🌱 I’m currently learning **Java** and **Rust**.
+
+- 🛠️ Side projects: **SavePoint** (Android money tracker, Kotlin + Jetpack Compose) and **NxtUp** (Java Swing queue manager with an OBS overlay).
 
 - 📫 How to reach me **fikrilha099@gmail.com**
 
@@ -25,12 +26,13 @@
 <h3 align="left">Languages and Tools:</h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=adonis,git,laravel,html,java,ts,mysql,postgres,postman" />
+    <img src="https://skillicons.dev/icons?i=php,laravel,mysql,redis,docker,linux,git,postman,java,kotlin,rust,ts" />
   </a>
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=caesar013&show_icons=true&theme=dark&locale=en&layout=compact" alt="caesar013" /></p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=caesar013&show_icons=true&theme=dark&locale=en" alt="caesar013 stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=caesar013&hide=jupyter%20notebook&theme=dark&locale=en&layout=compact" alt="caesar013 top languages" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=caesar013&show_icons=true&theme=dark&locale=en" alt="caesar013" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=caesar013&theme=dark" alt="caesar013" /></p>
+<p align="center"><img src="https://streak-stats.demolab.com/?user=caesar013&theme=dark" alt="caesar013 streak" /></p>
